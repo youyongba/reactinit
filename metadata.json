@@ -1,0 +1,6 @@
+{
+  "name": "ArchKit React Scaffold",
+  "description": "基于 React、Redux Toolkit、JavaScript 与 SSG/CSR 混合渲染的通用解耦前端脚手架",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

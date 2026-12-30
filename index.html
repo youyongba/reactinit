@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="format-detection" content="telephone=no, email=no" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)" />
+    <title>ArchKit — React + Redux + SSG/CSR H5 脚手架</title>
+    <meta name="description" content="采用 React、Redux Toolkit、JavaScript 与 SSG/CSR 混合渲染的前端脚手架，支持桌面端与移动端 H5，pages/reducers/actions 目录一一对应。" />
+    <meta property="og:title" content="ArchKit — React + Redux + SSG/CSR H5 脚手架" />
+    <meta property="og:description" content="pages、components、reducers、actions 一一对应，原生支持 SSG/CSR 与 H5 移动端适配。" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+    <!--app-head-->
+  </head>
+  <body class="bg-neutral-50 text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100 antialiased">
+    <div id="root" data-ssr-route="<!--ssr-route-->"><!--app-html--></div>
+    <!--preloaded-state-->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+
